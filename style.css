@@ -1,0 +1,64 @@
+/* Fonts and basic layout */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #ffe5b4, #da939b);
+  color: #333;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+header {
+  text-align: center;
+  padding: 2rem 1rem;
+  background: url('https://www.transparenttextures.com/patterns/stardust.png');
+  font-family: 'Dancing Script', cursive;
+  font-size: 2rem;
+  color: #8B0000;
+  background-color: #fff0e6;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.card-c {
+  display: flex;
+  flex-wrap:wrap;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.card {
+  width: 300px;
+  background: #ffffffdd;
+  border-radius: 16px;
+  box-shadow:   20px rgba(255, 99,71, 0.2);
+  padding: 1.5rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 2px dashed #ffb347;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 12px 24px rgba(255, 99, 71, 0.4);
+}
+
+.card h2 {
+  font-family: 'Dancing Script', cursive;
+  color: #c0392b;
+  margin-bottom: 0.5rem;
+}
+
+.card p {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+@media (min-width: 600px) {
+  .card-c {
+    flex-direction: row;
+    justify-content: space-around;
+  }
+
+  .card {
+    width: 30%;
+  }
+}
